@@ -44,6 +44,8 @@ Kingmaker |   |   |   |  
   | Ring of Blur |   | This ring grants its wearer a continuous blur spell effect. | C2Scroll
   | Ring of Enhanced Summons |   | This ring grants the monsters summoned by its wearer a +2 enhancement bonus for their weapons. | C2Scroll
   | Ring of the Beast King |   | This ring grants its wearer's animal companion (if they have one) a +2 enhancement bonus to Strength and Dexterity scores. | C2Scroll
+  | Solid Strategy | Warhammer | This +5 holy warhammer grants its wielder the ability to move without provoking attacks of opportunity. | Added to Gilmore
+  | Sigil of Creation |   | Whenever the wearer of this ring uses their kinetic healer wild talent, it also applies the effect of the restoration spell to the target. The talent is always empowered, as though using the Empower Spell feat. Empower Spell: All variable, numeric effects of an empowered spell are increased by half including bonuses to those rolls. Saving throws and opposed rolls are not affected, nor are spells without random variables. | Added to Arsinoe
   |   |   |   |  
 Custom Items |   |   |   |  
   | Prismatic Blade | Bastard Sword | Sword that deals 2d10, but only energy. Energy Type changes on attack. | C4 Gilmore
@@ -51,4 +53,13 @@ Custom Items |   |   |   |  
   | Ring of Evershield |   | Provides the wearer constant effect of shield spell. | C2 Scroll
   | Catskin Leather |   | Leather armor +2. Max Dexterity bonus increased by 5 and no Arcane Spell failure chance. | C2 Woljif
   | Pot of Plenty |   | Try add as recipe, or make it usable, check for food buff and apply random food buff if none found. | Giants Lair, near Drezen
-
+  | Book of Infinite Spells |   | Once per day this book may be used to produce 1 random spell scroll. | Act 3 Woljif
+  | Quiver of Flaming Arrows |   | Use per day. 80 charges. | Available at Wilcer
+  | Quiver of Frost |   | Use per day. 80 charges. | Available at Wilcer
+  |   |   |   |  
+Item Changes |   |   |   |  
+  | Marching Terror |   | Shaken on hit, fear on kill | Too strong, changes to be more reasonable
+  | Cold Iron Quiver |   | Use per day. 120 charges | Available at defenders hearth
+  |   |   |   |  
+Quest Rewards |   |   |   |  
+  | Ring of the Natural Born Commander |   | This ring grants its wearer a +3 insight bonus on all Persuasion skill checks. Modify to have (+4 DefectionBonus) | Timely take Drezen + Galfrey
